@@ -1,0 +1,244 @@
+{
+ "generatedAt": "2026-12-26T19:07:52Z",
+ "spot": {
+  "usdPerOunce": "3636.99",
+  "changeAbs": "-0.00",
+  "changePct": "-0.00",
+  "source": {
+   "id": "gold-api",
+   "name": "Gold-API · XAU/USD",
+   "nameAr": "Gold-API · الذهب/الدولار",
+   "url": "https://gold-api.com",
+   "publishedAt": "2026-12-26T19:07:44Z",
+   "fetchedAt": "2026-12-26T19:07:52Z"
+  },
+  "verification": {
+   "status": "VERIFIED",
+   "maxDeviationPct": "2.11",
+   "references": [
+    "igold-pure-rate"
+   ]
+  }
+ },
+ "fx": {
+  "usdEgp": "53.9137",
+  "usdAed": "3.6725",
+  "aedEgp": "14.6796",
+  "egyptSource": {
+   "id": "cbe",
+   "name": "Central Bank of Egypt",
+   "nameAr": "البنك المركزي المصري",
+   "url": "https://www.cbe.org.eg",
+   "publishedAt": "2026-12-24T09:00:00Z",
+   "fetchedAt": "2026-12-26T19:07:52Z"
+  },
+  "uaeSource": {
+   "id": "cbuae",
+   "name": "Central Bank of the UAE",
+   "nameAr": "مصرف الإمارات العربية المتحدة المركزي",
+   "url": "https://www.centralbank.ae",
+   "publishedAt": null,
+   "fetchedAt": "2026-12-26T19:07:52Z"
+  }
+ },
+ "boards": [
+  {
+   "market": "EGYPT",
+   "currency": "EGP",
+   "source": {
+    "id": "el-galla",
+    "name": "El Galla Gold (published prices)",
+    "nameAr": "الجلا للذهب (الأسعار المعلنة)",
+    "url": "https://elgallagold.com",
+    "publishedAt": "2026-12-26T14:01:00Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "quotes": [
+    {
+     "karat": 24,
+     "ask": "6445.00",
+     "bid": "6399.00",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 22,
+     "ask": "5904.21",
+     "bid": "5862.07",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 21,
+     "ask": "5640.00",
+     "bid": "5600.00",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 18,
+     "ask": "4834.23",
+     "bid": "4799.73",
+     "changePct": "-0.00"
+    }
+   ]
+  },
+  {
+   "market": "UAE",
+   "currency": "AED",
+   "source": {
+    "id": "dgjg",
+    "name": "Dubai Gold & Jewellery Group",
+    "nameAr": "مجموعة دبي للذهب والمجوهرات",
+    "url": "https://dubaicityofgold.com",
+    "publishedAt": "2026-12-26T19:07:52Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "quotes": [
+    {
+     "karat": 24,
+     "ask": "433.68",
+     "bid": "425.10",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 22,
+     "ask": "397.29",
+     "bid": "389.43",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 21,
+     "ask": "379.51",
+     "bid": "372.00",
+     "changePct": "-0.00"
+    },
+    {
+     "karat": 18,
+     "ask": "325.30",
+     "bid": "318.85",
+     "changePct": "-0.00"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source": {
+    "id": "gold-api",
+    "name": "Gold-API · XAU/USD",
+    "nameAr": "Gold-API · الذهب/الدولار",
+    "url": "https://gold-api.com",
+    "publishedAt": "2026-12-26T19:07:44Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "PRIMARY",
+   "health": "HEALTHY",
+   "description": "Live spot (free API, interim until licensed feed)",
+   "descriptionAr": "سعر فوري مباشر (مصدر مجاني مؤقت)",
+   "deviationPct": null
+  },
+  {
+   "source": {
+    "id": "cbe",
+    "name": "Central Bank of Egypt",
+    "nameAr": "البنك المركزي المصري",
+    "url": "https://www.cbe.org.eg",
+    "publishedAt": "2026-12-24T09:00:00Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "OFFICIAL",
+   "health": "HEALTHY",
+   "description": "USD/EGP, AED/EGP official (mid of buy/sell)",
+   "descriptionAr": "أسعار الصرف الرسمية (متوسط الشراء والبيع)",
+   "deviationPct": null
+  },
+  {
+   "source": {
+    "id": "cbuae",
+    "name": "Central Bank of the UAE",
+    "nameAr": "مصرف الإمارات العربية المتحدة المركزي",
+    "url": "https://www.centralbank.ae",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "OFFICIAL",
+   "health": "HEALTHY",
+   "description": "USD/AED official peg 3.6725",
+   "descriptionAr": "الدولار/الدرهم · الربط الرسمي 3.6725",
+   "deviationPct": "0.00"
+  },
+  {
+   "source": {
+    "id": "egajtd",
+    "name": "Gold Division (egajtd)",
+    "nameAr": "الشعبة العامة للذهب والمجوهرات",
+    "url": "https://egajtd.com",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "OFFICIAL",
+   "health": "STALE",
+   "description": "Published table disagrees with spot × CBE rate — not used",
+   "descriptionAr": "الجدول المنشور لا يطابق السعر العالمي × سعر الصرف — غير مستخدم",
+   "deviationPct": "26.91"
+  },
+  {
+   "source": {
+    "id": "el-galla",
+    "name": "El Galla Gold (published prices)",
+    "nameAr": "الجلا للذهب (الأسعار المعلنة)",
+    "url": "https://elgallagold.com",
+    "publishedAt": "2026-12-26T14:01:00Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "CROSS_CHECK",
+   "health": "HEALTHY",
+   "description": "Egypt board (Gold Division fallback) · parity check passed",
+   "descriptionAr": "سعر مصر (بديل الشعبة) · مطابق للسعر العالمي",
+   "deviationPct": "2.24"
+  },
+  {
+   "source": {
+    "id": "dgjg",
+    "name": "Dubai Gold & Jewellery Group",
+    "nameAr": "مجموعة دبي للذهب والمجوهرات",
+    "url": "https://dubaicityofgold.com",
+    "publishedAt": "2026-12-26T19:07:52Z",
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "OFFICIAL",
+   "health": "DOWN",
+   "description": "Unavailable — parity estimate used",
+   "descriptionAr": "غير متاح — تم استخدام تقدير",
+   "deviationPct": null
+  },
+  {
+   "source": {
+    "id": "gold-era-eg",
+    "name": "Gold Era Egypt (price list)",
+    "nameAr": "جولد إيرا مصر (قائمة الأسعار)",
+    "url": "https://gold-era.eg",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "CROSS_CHECK",
+   "health": "HEALTHY",
+   "description": "18 products read",
+   "descriptionAr": "تمت قراءة 18 منتج",
+   "deviationPct": null
+  },
+  {
+   "source": {
+    "id": "igold",
+    "name": "iGold.ae (licensed UAE dealer)",
+    "nameAr": "آي جولد (تاجر مرخص في الإمارات)",
+    "url": "https://igold.ae",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-26T19:07:52Z"
+   },
+   "role": "CROSS_CHECK",
+   "health": "HEALTHY",
+   "description": "28 bars · pure rate 438.44 AED/g",
+   "descriptionAr": "28 سبيكة · سعر الخالص 438.44 درهم/جم",
+   "deviationPct": null
+  }
+ ]
+}
